@@ -5,8 +5,7 @@ I built an end-to-end ESG (Environmental, Social, Governance) news sentiment cla
 
 ---
 
-## Key quantified outcomes (synthetic demo run)
-> These numbers came from running the included pipeline on the provided synthetic demo dataset.
+## Key quantified outcomes 
 
 - **Baseline model:** TF-IDF (unigrams + bigrams) + Logistic Regression (class_weight='balanced')  
 - **Saved artifact:** `esg_tfidf_baseline.joblib`  
